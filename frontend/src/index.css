@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Be Vietnam Pro', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #EFFAFF;
+    color: #10284E;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes waveFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.water-gradient-banner {
+  background: linear-gradient(125deg, #0756A5 0%, #009FE3 48%, #0DA6A6 78%, #22A447 100%);
+  background-size: 200% 200%;
+  animation: waveFlow 14s ease infinite;
+}
+
+.aqua-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 159, 227, 0.16);
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 24px -8px rgba(7, 86, 165, 0.11);
+}
+
+.leaflet-container {
+  z-index: 10 !important;
+  font-family: 'Be Vietnam Pro', 'Inter', sans-serif !important;
+}

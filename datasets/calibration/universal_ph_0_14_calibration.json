@@ -1,0 +1,148 @@
+{
+  "version": "UNI-PH14-2026.1",
+  "swatches": [
+    {
+      "parameter_name": "pH",
+      "numeric_value": 1.0,
+      "range_label": "pH 0 – 1",
+      "environment_vi": "Axit rất mạnh",
+      "environment_en": "Very Strong Acid",
+      "hex_color": "#D61F2C",
+      "lab_l": 46.262,
+      "lab_a": 66.995,
+      "lab_b": 41.664
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 2.0,
+      "range_label": "pH 2",
+      "environment_vi": "Axit mạnh",
+      "environment_en": "Strong Acid",
+      "hex_color": "#E8432E",
+      "lab_l": 53.355,
+      "lab_a": 62.091,
+      "lab_b": 48.801
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 3.0,
+      "range_label": "pH 3",
+      "environment_vi": "Axit",
+      "environment_en": "Acidic",
+      "hex_color": "#F26822",
+      "lab_l": 60.693,
+      "lab_a": 49.848,
+      "lab_b": 61.153
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 4.0,
+      "range_label": "pH 4",
+      "environment_vi": "Axit trung bình",
+      "environment_en": "Moderately Acidic",
+      "hex_color": "#F7941D",
+      "lab_l": 70.21,
+      "lab_a": 29.799,
+      "lab_b": 70.489
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 5.0,
+      "range_label": "pH 5",
+      "environment_vi": "Axit nhẹ",
+      "environment_en": "Weakly Acidic",
+      "hex_color": "#FBC02D",
+      "lab_l": 80.962,
+      "lab_a": 8.849,
+      "lab_b": 75.051
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 6.0,
+      "range_label": "pH 6",
+      "environment_vi": "Hơi axit",
+      "environment_en": "Slightly Acidic",
+      "hex_color": "#E6D229",
+      "lab_l": 83.484,
+      "lab_a": -9.437,
+      "lab_b": 77.485
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 7.0,
+      "range_label": "pH 7",
+      "environment_vi": "Trung tính",
+      "environment_en": "Neutral",
+      "hex_color": "#6DBE45",
+      "lab_l": 69.829,
+      "lab_a": -46.237,
+      "lab_b": 51.856
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 8.0,
+      "range_label": "pH 8",
+      "environment_vi": "Gần trung tính / Kiềm rất nhẹ",
+      "environment_en": "Near Neutral / Mild Alkaline",
+      "hex_color": "#289E6A",
+      "lab_l": 57.983,
+      "lab_a": -44.543,
+      "lab_b": 18.173
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 9.0,
+      "range_label": "pH 9",
+      "environment_vi": "Kiềm nhẹ",
+      "environment_en": "Weakly Alkaline",
+      "hex_color": "#1488C8",
+      "lab_l": 53.947,
+      "lab_a": -6.53,
+      "lab_b": -41.375
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 10.0,
+      "range_label": "pH 10",
+      "environment_vi": "Kiềm trung bình",
+      "environment_en": "Moderately Alkaline",
+      "hex_color": "#265AA6",
+      "lab_l": 38.684,
+      "lab_a": 10.411,
+      "lab_b": -45.9
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 11.0,
+      "range_label": "pH 11",
+      "environment_vi": "Kiềm",
+      "environment_en": "Alkaline",
+      "hex_color": "#4B3B96",
+      "lab_l": 31.406,
+      "lab_a": 31.463,
+      "lab_b": -47.885
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 12.0,
+      "range_label": "pH 12",
+      "environment_vi": "Kiềm mạnh",
+      "environment_en": "Strong Alkaline",
+      "hex_color": "#6A2C91",
+      "lab_l": 31.601,
+      "lab_a": 45.336,
+      "lab_b": -44.33
+    },
+    {
+      "parameter_name": "pH",
+      "numeric_value": 13.5,
+      "range_label": "pH 13 – 14",
+      "environment_vi": "Kiềm rất mạnh",
+      "environment_en": "Very Strong Alkaline",
+      "hex_color": "#4A186B",
+      "lab_l": 20.715,
+      "lab_a": 38.639,
+      "lab_b": -38.154
+    }
+  ]
+}

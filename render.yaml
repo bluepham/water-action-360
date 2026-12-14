@@ -1,0 +1,24 @@
+# Official Render.com Blueprint (https://dashboard.render.com/blueprints)
+# Deploys the complete WATER ACTION 360 platform (React 3D Frontend + FastAPI Backend +
+# 23 Blender 3D .GLB models + OpenCV Water AI Scan + CVA Bot 8-Viseme Lip-Sync)
+services:
+  - type: web
+    name: water-action-360
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: APP_ENV
+        value: demo
+      - key: DEMO_MODE
+        value: "true"
+      - key: DEMO_ADMIN_USERNAME
+        value: admin
+      - key: DEMO_ADMIN_PASSWORD
+        value: "123456"
+      - key: ENABLE_EDGE_TTS_ENGLISH
+        value: "true"
+      - key: JWT_SECRET_KEY
+        generateValue: true

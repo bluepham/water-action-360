@@ -1,0 +1,32 @@
+{
+  "dataset_notice": "Tách biệt rõ kết quả trên ảnh chụp thật (REAL_PHOTO) và bộ ảnh mô phỏng kiểm thử thuật toán (SIMULATED_BENCHMARK - không công bố thay cho nghiên cứu thực địa 300-1000 ảnh).",
+  "real_photograph_test": {
+    "file": "real_ph_strip_blue.jpg",
+    "quality_status": "accepted",
+    "extracted_hex": "#0F8AD1",
+    "extracted_lab": [
+      54.948,
+      -4.551,
+      -44.887
+    ],
+    "estimated_ph": 9.0,
+    "nearest_range": "pH 9",
+    "delta_e_2000": 1.403
+  },
+  "simulated_algorithm_verification": {
+    "data_type": "SIMULATED_TEST_DATA",
+    "samples_count": 26,
+    "mae_ph_units": 0.023,
+    "within_0_5_ph_tolerance_pct": 96.2,
+    "quality_refusal_checks": [
+      {
+        "case": "underexposed_dark",
+        "status": "rejected"
+      },
+      {
+        "case": "severe_specular_glare",
+        "status": "rejected"
+      }
+    ]
+  }
+}

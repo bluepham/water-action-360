@@ -1,0 +1,16 @@
+{
+  "name": "WATER ACTION 360 – Giáo dục STEM & Bảo vệ Nguồn nước",
+  "short_name": "WATER ACTION 360",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EFFAFF",
+  "theme_color": "#0756A5",
+  "description": "Hành động thật – Kết nối thật – Thay đổi thật.",
+  "icons": [
+    {
+      "src": "/images/hero_banner.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
